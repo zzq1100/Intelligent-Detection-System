@@ -1,0 +1,64 @@
+# === 编译生成的临时文件夹 ===
+Listings/
+Objects/
+DebugConfig/
+Debug/
+Release/
+bin-debug/
+bin-release/
+[Oo]bj/
+[Bb]in/
+
+# === 编译生成的文件 ===
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.map
+*.lst
+*.lnp
+*.dep
+*.sct
+*.i
+*.iex
+*.build_log.htm
+*.htm
+*.bak
+
+# === RTE 生成的调试配置（保留 RTE_Components.h）===
+**/RTE/Device/
+*.dbgconf
+*.scvd
+
+# === 用户本地配置 ===
+*.uvgui.*
+*.uvguix.*
+.15981
+.vscode/
+.vs/
+.settings/
+*.log
+*.lock
+
+# === CubeMX 冗余 CMSIS 内容（未使用）===
+**/Drivers/CMSIS/DSP/
+**/Drivers/CMSIS/NN/
+**/Drivers/CMSIS/docs/
+**/Drivers/CMSIS/Lib/
+**/Drivers/CMSIS/Device/**/Source/
+
+# === 其他开发环境残留 ===
+*.exe
+*.sln
+*.vcxproj
+*.filters
+*.user
+*.suo
+*.db
+*.ipch
+*.json
+*.swf
+*.air
+*.ipa
+*.apk
