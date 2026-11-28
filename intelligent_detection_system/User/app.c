@@ -21,8 +21,9 @@ void app_start(void)
 
     while (1)
     {
-        aht20_read_data(&aht20);
-        printf("湿度(humidity): %.2f, 温度(temperature): %.2fC", aht20.humidity, aht20.temperature);
-        HAL_Delay(1000);
+        // aht20_read_data(&aht20);
+        // printf("湿度(humidity): %.2f, 温度(temperature): %.2fC", aht20.humidity, aht20.temperature);
+        // HAL_Delay(1000);
+        aht20_start();
     }
 }
