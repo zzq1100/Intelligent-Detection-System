@@ -57,7 +57,7 @@ void aht20_read_data(aht20_data_t *data)
         LOG_DEBUG("AHT20 receive data failed");
         return;
     }
-    if ((receive_buffer[5] & 0x80) == 0x00)
+    if ((receive_buffer[0] & 0x80) == 0x00)
     {
         float humidity = (((uint32_t)receive_buffer[1] << 12) | ((uint32_t)receive_buffer[2] << 4) | ((uint32_t)receive_buffer[3] >> 4));
         float temperature = ((((uint32_t)receive_buffer[3] & 0x0F) << 16) | ((uint32_t)receive_buffer[4] << 8) | ((uint32_t)receive_buffer[5]));
@@ -91,7 +91,7 @@ void aht20_receive_data(void)
 /* 解析数据 */
 void aht20_data_parse(void)
 {
-    if ((read_buffer[5] & 0x80) == 0x00)
+    if ((read_buffer[0] & 0x80) == 0x00)
     {
         float humidity = (((uint32_t)read_buffer[1] << 12) | ((uint32_t)read_buffer[2] << 4) | ((uint32_t)read_buffer[3] >> 4));
         float temperature = ((((uint32_t)read_buffer[3] & 0x0F) << 16) | ((uint32_t)read_buffer[4] << 8) | ((uint32_t)read_buffer[5]));
